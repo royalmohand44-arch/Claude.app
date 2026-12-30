@@ -1,0 +1,48 @@
+name: mr1_native
+description: MR1 - Quran (Mushaf pages), azkar, prayer times and more. Native Flutter app.
+publish_to: none
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  shared_preferences: ^2.3.0
+  url_launcher: ^6.3.0
+  audioplayers: ^6.1.0
+
+flutter:
+  uses-material-design: true
+  fonts:
+    - family: Tajawal
+      fonts:
+        - asset: assets/fonts/Tajawal-Regular.ttf
+        - asset: assets/fonts/Tajawal-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Tajawal-Bold.ttf
+          weight: 700
+    - family: Lalezar
+      fonts:
+        - asset: assets/fonts/Lalezar-Regular.ttf
+    - family: AmiriQuran
+      fonts:
+        - asset: assets/fonts/AmiriQuran-Regular.ttf
+  assets:
+    - assets/azan.mp3
+    - assets/data/
+    - assets/data/gr/
+    - assets/data/hb/
+    - assets/data/hist/
+    - assets/data/hm/
+    - assets/data/mean/
+    - assets/data/muy/
+    - assets/data/nz/
+    - assets/data/quiz/
+    - assets/data/ref/
+    - assets/data/sady/
+    - assets/data/sajda/
+    - assets/data/tns/
+    - assets/data/tv/
+    - assets/data/umrah/
